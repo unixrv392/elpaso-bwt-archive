@@ -2,14 +2,14 @@
   "border": "Mexican Border",
   "commercial_vehicle_lanes": {
     "FAST_lanes": {
-      "delay_minutes": "35",
+      "delay_minutes": "30",
       "lanes_open": "3",
       "operational_status": "delay",
       "update_time": "At 11:00 am MST"
     },
     "maximum_lanes": "8",
     "standard_lanes": {
-      "delay_minutes": "45",
+      "delay_minutes": "50",
       "lanes_open": "4",
       "operational_status": "delay",
       "update_time": "At 11:00 am MST"
@@ -20,15 +20,15 @@
   "hours": "24 hrs/day",
   "passenger_vehicle_lanes": {
     "NEXUS_SENTRI_lanes": {
-      "delay_minutes": "1",
+      "delay_minutes": "5",
       "lanes_open": "4",
       "operational_status": "no delay",
       "update_time": "At 11:00 am MST"
     },
     "maximum_lanes": "13",
     "ready_lanes": {
-      "delay_minutes": "45",
-      "lanes_open": "3",
+      "delay_minutes": "60",
+      "lanes_open": "2",
       "operational_status": "delay",
       "update_time": "At 11:00 am MST"
     },
