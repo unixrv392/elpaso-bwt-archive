@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T11:01:54Z",
+  "fetched_at": "2026-12-15T08:34:44Z",
   "ports": [
     {
       "port_number": "240221",
@@ -7,8 +7,8 @@
       "port_name": "El Paso",
       "crossing_name": "",
       "hours": "24 hrs/day",
-      "date": "12/14/2026",
-      "time": "03:52:42",
+      "date": "12/15/2026",
+      "time": "01:34:17",
       "port_status": "Open",
       "commercial_vehicle_lanes": {
         "maximum_lanes": "6",
@@ -69,8 +69,8 @@
       "port_name": "El Paso",
       "crossing_name": "Bridge of the Americas (BOTA)",
       "hours": "24 hrs/day",
-      "date": "12/14/2026",
-      "time": "03:52:42",
+      "date": "12/15/2026",
+      "time": "01:34:17",
       "port_status": "Open",
       "commercial_vehicle_lanes": {
         "maximum_lanes": "3",
@@ -90,10 +90,10 @@
       "passenger_vehicle_lanes": {
         "maximum_lanes": "14",
         "standard_lanes": {
-          "update_time": "At 3:00 am MST",
-          "operational_status": "delay",
-          "delay_minutes": "35",
-          "lanes_open": "1"
+          "update_time": "At 2:00 am MST",
+          "operational_status": "no delay",
+          "delay_minutes": "4",
+          "lanes_open": "2"
         },
         "NEXUS_SENTRI_lanes": {
           "update_time": "",
@@ -102,18 +102,18 @@
           "lanes_open": ""
         },
         "ready_lanes": {
-          "update_time": "At 3:00 am MST",
-          "operational_status": "delay",
-          "delay_minutes": "25",
-          "lanes_open": "6"
+          "update_time": "At 2:00 am MST",
+          "operational_status": "no delay",
+          "delay_minutes": "3",
+          "lanes_open": "3"
         }
       },
       "pedestrian_lanes": {
         "maximum_lanes": "4",
         "standard_lanes": {
-          "update_time": "At 3:00 am MST",
+          "update_time": "At 2:00 am MST",
           "operational_status": "no delay",
-          "delay_minutes": "3",
+          "delay_minutes": "0",
           "lanes_open": "1"
         },
         "ready_lanes": {
@@ -131,8 +131,8 @@
       "port_name": "El Paso",
       "crossing_name": "Paso Del Norte (PDN)",
       "hours": "24 hrs/day",
-      "date": "12/14/2026",
-      "time": "03:52:42",
+      "date": "12/15/2026",
+      "time": "01:34:17",
       "port_status": "Open",
       "commercial_vehicle_lanes": {
         "maximum_lanes": "N/A",
@@ -152,30 +152,30 @@
       "passenger_vehicle_lanes": {
         "maximum_lanes": "12",
         "standard_lanes": {
-          "update_time": "At 2:00 am MST",
-          "operational_status": "delay",
-          "delay_minutes": "20",
+          "update_time": "At 1:00 am MST",
+          "operational_status": "no delay",
+          "delay_minutes": "5",
           "lanes_open": "1"
         },
         "NEXUS_SENTRI_lanes": {
-          "update_time": "At 2:00 am MST",
+          "update_time": "At 1:00 am MST",
           "operational_status": "no delay",
           "delay_minutes": "1",
           "lanes_open": "1"
         },
         "ready_lanes": {
-          "update_time": "At 2:00 am MST",
-          "operational_status": "delay",
-          "delay_minutes": "15",
-          "lanes_open": "2"
+          "update_time": "At 1:00 am MST",
+          "operational_status": "no delay",
+          "delay_minutes": "3",
+          "lanes_open": "1"
         }
       },
       "pedestrian_lanes": {
         "maximum_lanes": "14",
         "standard_lanes": {
-          "update_time": "At 2:00 am MST",
+          "update_time": "At 1:00 am MST",
           "operational_status": "no delay",
-          "delay_minutes": "1",
+          "delay_minutes": "0",
           "lanes_open": "3"
         },
         "ready_lanes": {
@@ -193,8 +193,8 @@
       "port_name": "El Paso",
       "crossing_name": "Stanton DCL",
       "hours": "6 am-Midnight",
-      "date": "12/14/2026",
-      "time": "03:52:42",
+      "date": "12/15/2026",
+      "time": "01:34:17",
       "port_status": "Closed",
       "commercial_vehicle_lanes": {
         "maximum_lanes": "N/A",
@@ -255,8 +255,8 @@
       "port_name": "El Paso",
       "crossing_name": "Ysleta",
       "hours": "24 hrs/day",
-      "date": "12/14/2026",
-      "time": "03:52:42",
+      "date": "12/15/2026",
+      "time": "01:34:17",
       "port_status": "Open",
       "commercial_vehicle_lanes": {
         "maximum_lanes": "8",
@@ -282,22 +282,22 @@
           "lanes_open": ""
         },
         "NEXUS_SENTRI_lanes": {
-          "update_time": "At 3:00 am MST",
+          "update_time": "At 1:00 am MST",
           "operational_status": "no delay",
           "delay_minutes": "1",
           "lanes_open": "1"
         },
         "ready_lanes": {
-          "update_time": "At 3:00 am MST",
-          "operational_status": "delay",
-          "delay_minutes": "50",
+          "update_time": "At 1:00 am MST",
+          "operational_status": "no delay",
+          "delay_minutes": "1",
           "lanes_open": "2"
         }
       },
       "pedestrian_lanes": {
         "maximum_lanes": "4",
         "standard_lanes": {
-          "update_time": "At 3:00 am MST",
+          "update_time": "At 1:00 am MST",
           "operational_status": "no delay",
           "delay_minutes": "1",
           "lanes_open": "2"
