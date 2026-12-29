@@ -23,20 +23,20 @@
       "delay_minutes": "1",
       "lanes_open": "2",
       "operational_status": "no delay",
-      "update_time": "At 11:00 am MST"
+      "update_time": "At 4:00 pm MST"
     },
     "maximum_lanes": "12",
     "ready_lanes": {
-      "delay_minutes": "55",
+      "delay_minutes": "78",
       "lanes_open": "2",
       "operational_status": "delay",
-      "update_time": "At 11:00 am MST"
+      "update_time": "At 4:00 pm MST"
     },
     "standard_lanes": {
-      "delay_minutes": "60",
-      "lanes_open": "2",
+      "delay_minutes": "82",
+      "lanes_open": "1",
       "operational_status": "delay",
-      "update_time": "At 11:00 am MST"
+      "update_time": "At 4:00 pm MST"
     }
   },
   "pedestrian_lanes": {
@@ -48,10 +48,10 @@
       "update_time": ""
     },
     "standard_lanes": {
-      "delay_minutes": "19",
-      "lanes_open": "9",
+      "delay_minutes": "14",
+      "lanes_open": "6",
       "operational_status": "delay",
-      "update_time": "At 11:00 am MST"
+      "update_time": "At 4:00 pm MST"
     }
   },
   "port_name": "El Paso",
