@@ -21,16 +21,16 @@
   "passenger_vehicle_lanes": {
     "NEXUS_SENTRI_lanes": {
       "delay_minutes": "5",
-      "lanes_open": "3",
+      "lanes_open": "1",
       "operational_status": "no delay",
-      "update_time": "At 4:00 pm MST"
+      "update_time": "At 10:00 pm MST"
     },
     "maximum_lanes": "13",
     "ready_lanes": {
-      "delay_minutes": "65",
-      "lanes_open": "4",
-      "operational_status": "delay",
-      "update_time": "At 4:00 pm MST"
+      "delay_minutes": "5",
+      "lanes_open": "2",
+      "operational_status": "no delay",
+      "update_time": "At 10:00 pm MST"
     },
     "standard_lanes": {
       "delay_minutes": "",
@@ -49,9 +49,9 @@
     },
     "standard_lanes": {
       "delay_minutes": "5",
-      "lanes_open": "3",
+      "lanes_open": "2",
       "operational_status": "no delay",
-      "update_time": "At 4:00 pm MST"
+      "update_time": "At 10:00 pm MST"
     }
   },
   "port_name": "El Paso",
